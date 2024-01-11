@@ -1,0 +1,2 @@
+## OUTPUT:
+![image](https://github.com/ABHISHEKANGADI33/ML-PROJECT/assets/105427401/9b4a04e9-2c40-4c89-910b-36aa71d7083c)
